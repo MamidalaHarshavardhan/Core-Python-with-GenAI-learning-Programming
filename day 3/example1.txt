@@ -1,0 +1,3 @@
+This is a sample text file with some random text.
+Learning Python can be interesting and fun.
+Random text: 42 apples, blue skies, and quiet rivers.

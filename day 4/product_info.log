@@ -1,0 +1,4 @@
+Vendor:Vendor1	 GST:GST123	Product:switch	 BillingCost(include GST):236.0		Billing date:Thu Dec 10 14:18:55 2026
+Vendor:Vendor1	 GST:GST123	Product:router	 BillingCost(include GST):708.0		Billing date:Thu Dec 10 14:18:55 2026
+Vendor:Vendor2	 GST:GST456	Product:keyboard	 BillingCost(include GST):295.0		Billing date:Thu Dec 10 14:21:05 2026
+Vendor:Vendor2	 GST:GST456	Product:mouse	 BillingCost(include GST):141.6		Billing date:Thu Dec 10 14:21:05 2026
